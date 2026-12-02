@@ -62,7 +62,7 @@
 .main-nav a,.footer a { color: inherit; text-decoration: none; transition: color .2s; }
 .main-nav a:hover,.footer a:hover { color: var(--accent); }
 .hero { height: 100svh; min-height: 680px; max-height: 1000px; position: relative; display: grid; place-items: center; overflow: hidden; }
-.hero-photo { position: absolute; inset: -3%; width: 106%; height: 106%; object-fit: cover; will-change: transform; }
+.hero-photo { position: absolute; inset: -3%; width: 106%; max-width: none; height: 106%; max-height: none; object-fit: cover; will-change: transform; }
 .hero::after { content: ''; position: absolute; inset: 0; background: var(--hero-wash); pointer-events: none; }
 .hero-copy { position: relative; z-index: 1; text-align: center; padding: 90px 24px 55px; }
 .hero-badge { display: inline-flex; align-items: center; gap: 9px; border: 1px solid color-mix(in oklch, var(--foreground) 20%, transparent); background: var(--glass); backdrop-filter: blur(10px); border-radius: 999px; padding: 7px 19px; font-size: 13px; }
