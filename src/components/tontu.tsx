@@ -5,7 +5,7 @@ import { Sheet, SheetContent, SheetDescription, SheetTitle } from '@/components/
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
 import { bagCount, bagTotal, changeQuantity, filterProducts, money, numeral, products, type Bag, type Category, type Product } from '@/lib/shop';
 import hero from '@/assets/hero.jpg';
-import craft from '@/assets/craft.jpg';
+import craft from '@/assets/craft.webp';
 import panna from '@/assets/panna.jpg';
 import tercha from '@/assets/tercha.jpg';
 import muslin from '@/assets/muslin.jpg';
